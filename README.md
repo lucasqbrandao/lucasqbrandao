@@ -10,7 +10,8 @@ Full stack developer based in Fortaleza, Brazil, focused on LLM applications and
 
 ## Stack
 
-- **AI:** LLM agents, MCP, multi-agent orchestration, Claude Code
+- **AI:** LLM agents, MCP, multi-agent orchestration
+- **AI tools I use daily:** Claude API and Claude Code, OpenAI Codex, Google Antigravity (Gemini), GitHub Copilot, Perplexity (API and Comet), Meta Muse, Higgsfield and Google Flow (image and video generation)
 - **Languages:** Python, Java, TypeScript, SQL
 - **Back end:** Spring Boot 3, Spring Batch, REST APIs
 - **Front end:** React, Next.js, Material-UI
